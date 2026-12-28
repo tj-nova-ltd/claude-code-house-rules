@@ -2,14 +2,14 @@
 
 <p align="center"><b>Drop-in, stdlib-only Python hooks for Claude Code that stop hanging Bash commands, keep MEMORY.md inside the part Claude Code loads, inject rules only when a prompt needs them, and repair transcripts broken by a bad image.</b></p>
 
-<p align="center"><a href="https://github.com/tj-nova-labs/claude-code-house-rules/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-labs/claude-code-house-rules/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
+<p align="center"><a href="https://github.com/tj-nova-ltd/claude-code-house-rules/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-ltd/claude-code-house-rules/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
 
 <p align="center"><a href="#quick-start">Quick start</a> · <a href="#hooks">Hooks</a> · <a href="#writing-rules">Writing rules</a> · <a href="#how-it-compares">Compare</a> · <a href="#faq">FAQ</a> · <a href="README.zh-CN.md">中文</a></p>
 
 ## Quick start
 
 ```bash
-git clone https://github.com/tj-nova-labs/claude-code-house-rules && cd claude-code-house-rules
+git clone https://github.com/tj-nova-ltd/claude-code-house-rules && cd claude-code-house-rules
 python3 tools/try_hook.py no_hang_guard "tail -f /var/log/app.log"   # see a hook decide, no Claude Code needed
 ./install.sh --dry-run                                               # what would be copied and merged
 ./install.sh --settings                                              # install; ~/.claude/settings.json is backed up first

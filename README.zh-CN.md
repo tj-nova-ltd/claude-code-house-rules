@@ -2,12 +2,12 @@
 
 <p align="center"><b>只用 Python 标准库的 Claude Code 钩子：拦下会把会话挂死的 Bash 命令，让 MEMORY.md 始终留在 Claude Code 实际加载的范围内，规则只在话题需要时注入，坏图卡死的会话记录能修复。</b></p>
 
-<p align="center"><a href="https://github.com/tj-nova-labs/claude-code-house-rules/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-labs/claude-code-house-rules/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
+<p align="center"><a href="https://github.com/tj-nova-ltd/claude-code-house-rules/actions/workflows/ci.yml"><img src="https://github.com/tj-nova-ltd/claude-code-house-rules/actions/workflows/ci.yml/badge.svg" alt="CI"></a></p>
 
 ## 上手
 
 ```bash
-git clone https://github.com/tj-nova-labs/claude-code-house-rules && cd claude-code-house-rules
+git clone https://github.com/tj-nova-ltd/claude-code-house-rules && cd claude-code-house-rules
 python3 tools/try_hook.py no_hang_guard "tail -f /var/log/app.log"   # 不开 Claude Code 也能看钩子怎么判
 ./install.sh --dry-run                                               # 先看会复制什么、合并什么
 ./install.sh --settings                                              # 安装；会先备份 ~/.claude/settings.json
